@@ -67,32 +67,34 @@ via `order_id`, `customer_id`, `product_id`, or `seller_id`.
 
 ## Repository Structure
 
+```
 olist-sql-analysis/
 ├── README.md
 ├── LIMITATIONS.md
 ├── learnings.md
 ├── data_model.png
 └── queries/
-├── 01_foundations/
-│   ├── 01_total_revenue_by_month.sql
-│   ├── 02_average_order_value.sql
-│   ├── 03_top_categories_by_revenue.sql
-│   ├── 04_order_status_breakdown.sql
-│   ├── 05_avg_delivery_time.sql
-│   ├── 06_payment_type_distribution.sql
-│   ├── 07_revenue_by_state.sql
-│   └── 08_top_sellers_by_revenue.sql
-├── 02_customers/
-│   ├── 09_new_vs_returning.sql
-│   ├── 10_repeat_purchase_rate.sql
-│   ├── 11_top_customers_by_spend.sql
-│   ├── 12_customer_concentration.sql
-│   └── 13_rfm_segmentation.sql
-└── 03_operations/
-├── 14_late_delivery_rate.sql
-├── 15_delivery_delay_by_state.sql
-├── 16_worst_sellers.sql
-└── 17_delay_vs_review_score.sql
+    ├── 01_foundations/
+    │   ├── 01_total_revenue_by_month.sql
+    │   ├── 02_average_order_value.sql
+    │   ├── 03_top_categories_by_revenue.sql
+    │   ├── 04_order_status_breakdown.sql
+    │   ├── 05_avg_delivery_time.sql
+    │   ├── 06_payment_type_distribution.sql
+    │   ├── 07_revenue_by_state.sql
+    │   └── 08_top_sellers_by_revenue.sql
+    ├── 02_customers/
+    │   ├── 09_new_vs_returning.sql
+    │   ├── 10_repeat_purchase_rate.sql
+    │   ├── 11_top_customers_by_spend.sql
+    │   ├── 12_customer_concentration.sql
+    │   └── 13_rfm_segmentation.sql
+    └── 03_operations/
+        ├── 14_late_delivery_rate.sql
+        ├── 15_delivery_delay_by_state.sql
+        ├── 16_worst_sellers.sql
+        └── 17_delay_vs_review_score.sql
+```
 
 ## Methodology Notes
 
@@ -108,12 +110,12 @@ See [LIMITATIONS.md](./LIMITATIONS.md) for full details including
 data coverage gaps, RFM assumption notes, and what I would
 do differently with more data.
 
-## Project Walkthrough
-
-*(Loom video — coming soon)*
-
 ## What's Next
 
 - Power BI dashboard built on top of these SQL queries
 - Customer churn prediction model in Python
 - A/B testing framework for delivery estimate accuracy
+
+## Author
+
+**Ritinder Kaur** · [GitHub](https://github.com/ritscode17)
